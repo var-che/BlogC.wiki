@@ -1,0 +1,1 @@
+**BlogC** is blogging script that is designed to be clean and engaging. It is build on top of/using MVC concept which allows code to be clean, easy to edit and added. 
